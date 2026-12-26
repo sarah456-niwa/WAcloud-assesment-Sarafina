@@ -1,0 +1,23 @@
+# Dependencies & builds
+node_modules/
+dist/
+Frontend/node_modules/
+Frontend/dist/
+backend/**/bin/
+backend/**/obj/
+
+# Secrets & local config
+.env
+.env.local
+Frontend/.env
+Frontend/.env.local
+backend/src/Wacloud.Api/appsettings.Development.json
+backend/src/Wacloud.Api/appsettings.Local.json
+
+# IDE / OS
+.vs/
+.vscode/
+*.user
+*.suo
+.DS_Store
+Thumbs.db

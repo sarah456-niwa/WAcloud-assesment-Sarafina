@@ -1,0 +1,18 @@
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=localhost,1433;Database=WacloudDb;User Id=sa;Password=REPLACE_WITH_LOCAL_ENV_PASSWORD;TrustServerCertificate=True;"
+  },
+  "Jwt": {
+    "SigningKey": "REPLACE_WITH_AT_LEAST_32_CHAR_SECRET_FROM_USER_SECRETS_OR_ENV"
+  },
+  "Seed": {
+    "DemoPassword": "REPLACE_WITH_DEV_SEED_PASSWORD"
+  },
+  "Database": {
+    "AutoMigrate": true,
+    "SeedDemoData": true
+  },
+  "Swagger": {
+    "Enabled": true
+  }
+}
